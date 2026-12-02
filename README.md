@@ -50,15 +50,15 @@ gh cart 142
 ## Development
 
 ```bash
-npm install
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
 
 ## Tech Stack
 
-- Next.js 14 (App Router)
+- Next.js (App Router)
 - Tailwind CSS
 - Framer Motion
 - GitHub API (client-side)
